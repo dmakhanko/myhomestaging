@@ -4,6 +4,7 @@ import React, { useCallback } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, Calendar, ExternalLink } from "lucide-react";
+import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -76,11 +77,19 @@ export default function BlogPostClient({ content, post }) {
 
           {photos.length > 0 && (
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
-              {photos.map((url, idx) => (
-                <div key={idx} className="overflow-hidden border border-[#E6E1D7]">
-                  <img src={url} alt={`Фото ${idx + 1}`} className="h-64 w-full object-cover" />
-                </div>
-              ))}
+              {photos.map((url, idx) => {
+                const m = post.photoMeta?.[url];
+                const alt = m?.alt || `${post.title} — фото ${idx + 1}`;
+                return (
+                  <div key={idx} className="relative h-64 overflow-hidden border border-[#E6E1D7]">
+                    {m ? (
+                      <Image src={url} alt={alt} fill sizes="(max-width: 640px) 100vw, 440px" className="object-cover" priority={idx < 2} />
+                    ) : (
+                      <img src={url} alt={alt} className="h-64 w-full object-cover" loading={idx < 2 ? "eager" : "lazy"} />
+                    )}
+                  </div>
+                );
+              })}
             </div>
           )}
 
