@@ -30,19 +30,20 @@ const serviceColors = [
   { bg: "bg-[#E8A05B]/20", border: "border-[#E8A05B]/40", accent: "#E8A05B", text: "text-[#C4884D]" },
 ];
 
-const BeforeAfter = ({ beforeLabel, afterLabel, beforeUrl, afterUrl, projectTitle }) => (
+// photoMeta (необязательно): { [url]: { alt, w, h } } — описание фото для поиска; без него — общий alt.
+const BeforeAfter = ({ beforeLabel, afterLabel, beforeUrl, afterUrl, projectTitle, photoMeta }) => (
   <div className="grid gap-3 grid-cols-2">
     <div className="relative">
       <div className="relative aspect-[3/4] overflow-hidden bg-[#E8DED6]">
         {beforeUrl ? (
-          <Image src={beforeUrl} alt={`Хоум стейджинг квартиры в Москве — ${beforeLabel.toLowerCase()}${projectTitle ? `, ${projectTitle}` : ""}`} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
+          <Image src={beforeUrl} alt={photoMeta?.[beforeUrl]?.alt || `Хоум стейджинг квартиры в Москве — ${(beforeLabel || "").toLowerCase()}${projectTitle ? `, ${projectTitle}` : ""}`} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
         ) : null}
       </div>
     </div>
     <div className="relative">
       <div className="relative aspect-[3/4] overflow-hidden bg-[#E8DED6]">
         {afterUrl ? (
-          <Image src={afterUrl} alt={`Комплектация квартиры в Москве — ${afterLabel.toLowerCase()} после подготовки${projectTitle ? `, ${projectTitle}` : ""}`} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
+          <Image src={afterUrl} alt={photoMeta?.[afterUrl]?.alt || `Комплектация квартиры в Москве — ${(afterLabel || "").toLowerCase()} после подготовки${projectTitle ? `, ${projectTitle}` : ""}`} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
         ) : null}
       </div>
     </div>
@@ -390,6 +391,7 @@ export default function LandingClient({ content }) {
                         beforeUrl={c.beforeUrl || dummyImages.beforeUrl}
                         afterUrl={c.afterUrl || dummyImages.afterUrl}
                         projectTitle={c.title}
+                        photoMeta={c.photoMeta}
                       />
                     </div>
                     <div className="mt-3 text-sm text-[#4A4A4A]">{c.payoffLine}</div>

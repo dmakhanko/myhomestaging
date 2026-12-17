@@ -3,10 +3,11 @@
 import React, { useCallback, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { ArrowLeft, ArrowRight, X } from "lucide-react";
+import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 
-function Lightbox({ photos, startIdx, onClose }) {
+function Lightbox({ photos, alts, startIdx, onClose }) {
   const [idx, setIdx] = useState(startIdx);
   const prev = () => setIdx((i) => (i - 1 + photos.length) % photos.length);
   const next = () => setIdx((i) => (i + 1) % photos.length);
@@ -26,7 +27,7 @@ function Lightbox({ photos, startIdx, onClose }) {
           </button>
         </>
       )}
-      <img src={photos[idx]} alt={`Фото ${idx + 1}`} className="max-h-[90vh] max-w-[90vw] object-contain" onClick={(e) => e.stopPropagation()} />
+      <img src={photos[idx]} alt={alts?.[idx] || `Фото ${idx + 1}`} className="max-h-[90vh] max-w-[90vw] object-contain" onClick={(e) => e.stopPropagation()} />
       <div className="absolute bottom-4 text-white/60 text-sm">{idx + 1} / {photos.length}</div>
     </div>
   );
@@ -43,18 +44,31 @@ function ProjectPhotos({ card, dummyImages }) {
     return list;
   }, [card, dummyImages]);
 
+  // photoMeta (необязательно): { [url]: { alt, w, h } }. С размерами фото идёт через next/image
+  // (WebP/AVIF под ширину экрана, без прыжков вёрстки); без них — как раньше, обычным <img>.
+  const meta = card.photoMeta || {};
+  const alts = photos.map((url, i) => meta[url]?.alt || `${card.title} — фото ${i + 1}`);
+
   if (photos.length === 0) return null;
 
   return (
     <>
       <div className="mt-4" style={{ columns: photos.length === 1 ? 1 : 2, columnGap: "8px" }}>
-        {photos.map((url, i) => (
-          <button key={i} className="group relative w-full focus:outline-none" style={{ breakInside: "avoid", marginBottom: "8px", display: "block" }} onClick={() => setLightbox(i)}>
-            <img src={url} alt={`${card.title} — фото ${i + 1}`} className="w-full h-auto block transition-opacity duration-300 group-hover:opacity-90" loading="lazy" />
-          </button>
-        ))}
+        {photos.map((url, i) => {
+          const m = meta[url];
+          const cls = "w-full h-auto block transition-opacity duration-300 group-hover:opacity-90";
+          return (
+            <button key={i} className="group relative w-full focus:outline-none" style={{ breakInside: "avoid", marginBottom: "8px", display: "block" }} onClick={() => setLightbox(i)}>
+              {m?.w && m?.h ? (
+                <Image src={url} alt={alts[i]} width={m.w} height={m.h} sizes="(max-width: 640px) 50vw, 540px" className={cls} />
+              ) : (
+                <img src={url} alt={alts[i]} className={cls} loading="lazy" />
+              )}
+            </button>
+          );
+        })}
       </div>
-      {lightbox !== null && <Lightbox photos={photos} startIdx={lightbox} onClose={() => setLightbox(null)} />}
+      {lightbox !== null && <Lightbox photos={photos} alts={alts} startIdx={lightbox} onClose={() => setLightbox(null)} />}
     </>
   );
 }
@@ -106,7 +120,7 @@ export default function PortfolioClient({ content }) {
           {(portfolio.cards || []).map((c, idx) => {
             const color = portfolioColors[idx % portfolioColors.length];
             return (
-              <div key={c.id} className="m3-card overflow-hidden p-6 sm:p-8">
+              <div key={c.id} id={c.id} className="m3-card overflow-hidden p-6 sm:p-8 scroll-mt-6">
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
                     <div className="text-lg font-semibold text-[#333333]">{c.title}</div>
