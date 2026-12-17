@@ -3,11 +3,21 @@
 import React, { useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { Calendar } from "lucide-react";
+import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
+
+// photoMeta (необязательно): { [url]: { alt, w, h } } — своё описание фото и next/image (WebP/AVIF, нужный размер).
+function Thumb({ url, alt, meta }) {
+  if (meta?.[url]) {
+    return <Image src={url} alt={meta[url].alt || alt} fill sizes="(max-width: 640px) 50vw, 300px" className="object-cover" />;
+  }
+  return <img src={url} alt={alt} className="h-full w-full object-cover" loading="lazy" />;
+}
 
 function PhotoSections({ post, postTitle }) {
   const sections = post.photoSections || [];
   const photos = (post.photos || []).filter(Boolean);
+  const meta = post.photoMeta;
 
   if (sections.length > 0) {
     return (
@@ -18,7 +28,7 @@ function PhotoSections({ post, postTitle }) {
             <div className="grid gap-2 grid-cols-2 sm:grid-cols-3">
               {(section.urls || []).map((url, idx) => (
                 <div key={idx} className="relative overflow-hidden bg-[#E8DED6] aspect-[4/3]">
-                  <img src={url} alt={`Хоумстейджинг ${postTitle} — ${section.label.toLowerCase()}, фото ${idx + 1}`} className="h-full w-full object-cover" loading="lazy" />
+                  <Thumb url={url} meta={meta} alt={`Хоумстейджинг ${postTitle} — ${section.label.toLowerCase()}, фото ${idx + 1}`} />
                   <div className="absolute top-2 left-2 bg-white/90 backdrop-blur-sm px-2 py-1 text-xs font-semibold tracking-wider text-[#333333] uppercase">{section.label}</div>
                 </div>
               ))}
@@ -33,8 +43,8 @@ function PhotoSections({ post, postTitle }) {
   return (
     <div className="mt-6 grid gap-2 grid-cols-2 sm:grid-cols-3">
       {photos.map((url, idx) => (
-        <div key={idx} className="overflow-hidden bg-[#E8DED6] aspect-[4/3]">
-          <img src={url} alt={`Хоумстейджинг ${postTitle} — фото ${idx + 1}`} className="h-full w-full object-cover" loading="lazy" />
+        <div key={idx} className="relative overflow-hidden bg-[#E8DED6] aspect-[4/3]">
+          <Thumb url={url} meta={meta} alt={`Хоумстейджинг ${postTitle} — фото ${idx + 1}`} />
         </div>
       ))}
     </div>
