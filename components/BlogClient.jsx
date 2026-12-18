@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { Calendar } from "lucide-react";
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
+import ReviewBlock, { findReview } from "@/components/ReviewBlock";
 
 // photoMeta (необязательно): { [url]: { alt, w, h } } — своё описание фото и next/image (WebP/AVIF, нужный размер).
 function Thumb({ url, alt, meta }) {
@@ -97,6 +98,8 @@ export default function BlogClient({ content }) {
               </div>
 
               <PhotoSections post={post} postTitle={post.title} />
+
+              <ReviewBlock review={findReview(content, { postSlug: post.slug })} className="mt-6" />
 
               {post.content && (
                 <div className="mt-6 space-y-3 text-sm text-[#4A4A4A] leading-relaxed">

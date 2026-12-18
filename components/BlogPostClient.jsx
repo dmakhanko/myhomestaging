@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { ArrowLeft, Calendar, ExternalLink } from "lucide-react";
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
+import ReviewBlock, { findReview } from "@/components/ReviewBlock";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
@@ -92,6 +93,8 @@ export default function BlogPostClient({ content, post }) {
               })}
             </div>
           )}
+
+          <ReviewBlock review={findReview(content, { postSlug: post.slug })} className="mt-8" />
 
           <Card className="mt-8 border-[#E6E1D7] bg-white p-6 lg:p-8 shadow-sm">
             <div className="prose prose-lg max-w-none text-[#4A4A4A]">
