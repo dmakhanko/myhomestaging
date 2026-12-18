@@ -76,6 +76,8 @@ export default function BlogPostClient({ content, post }) {
             </span>
           </div>
 
+          <ReviewBlock review={findReview(content, { postSlug: post.slug })} className="mt-6" />
+
           {photos.length > 0 && (
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
               {photos.map((url, idx) => {
@@ -93,8 +95,6 @@ export default function BlogPostClient({ content, post }) {
               })}
             </div>
           )}
-
-          <ReviewBlock review={findReview(content, { postSlug: post.slug })} className="mt-8" />
 
           <Card className="mt-8 border-[#E6E1D7] bg-white p-6 lg:p-8 shadow-sm">
             <div className="prose prose-lg max-w-none text-[#4A4A4A]">

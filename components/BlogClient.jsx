@@ -97,9 +97,9 @@ export default function BlogClient({ content }) {
                 </span>
               </div>
 
-              <PhotoSections post={post} postTitle={post.title} />
-
               <ReviewBlock review={findReview(content, { postSlug: post.slug })} className="mt-6" />
+
+              <PhotoSections post={post} postTitle={post.title} />
 
               {post.content && (
                 <div className="mt-6 space-y-3 text-sm text-[#4A4A4A] leading-relaxed">
