@@ -6,6 +6,7 @@ import { ArrowLeft, ArrowRight, X } from "lucide-react";
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
+import ReviewBlock, { findReview } from "@/components/ReviewBlock";
 
 function Lightbox({ photos, alts, startIdx, onClose }) {
   const [idx, setIdx] = useState(startIdx);
@@ -131,6 +132,7 @@ export default function PortfolioClient({ content }) {
                     {c.badgeCost && <span className="text-xs px-2.5 py-1 rounded-full" style={{ backgroundColor: `${color}30`, color }}>{c.badgeCost}</span>}
                   </div>
                 </div>
+                <ReviewBlock review={findReview(content, { cardId: c.id })} className="mt-5" />
                 <ProjectPhotos card={c} dummyImages={dummyImages} />
                 {c.payoffLine && <div className="mt-4 text-sm text-[#4A4A4A]">{c.payoffLine}</div>}
               </div>

@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { ArrowLeft, Calendar, ExternalLink } from "lucide-react";
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
+import ReviewBlock, { findReview } from "@/components/ReviewBlock";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
@@ -74,6 +75,8 @@ export default function BlogPostClient({ content, post }) {
                 : "Без даты"}
             </span>
           </div>
+
+          <ReviewBlock review={findReview(content, { postSlug: post.slug })} className="mt-6" />
 
           {photos.length > 0 && (
             <div className="mt-6 grid gap-3 sm:grid-cols-2">
