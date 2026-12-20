@@ -380,8 +380,8 @@ export default function LandingClient({ content }) {
                         <div className="mt-1 text-sm text-[#4A4A4A]">{c.desc}</div>
                       </div>
                       <div className="flex items-center gap-2">
-                        <span className="text-xs px-2 py-1 rounded-full" style={{ backgroundColor: `${color}30`, color }}>{c.badgeTime}</span>
-                        <span className="text-xs px-2 py-1 rounded-full" style={{ backgroundColor: `${color}30`, color }}>{c.badgeCost}</span>
+                        {c.badgeTime && <span className="text-xs px-2 py-1 rounded-full" style={{ backgroundColor: `${color}30`, color }}>{c.badgeTime}</span>}
+                        {c.badgeCost && <span className="text-xs px-2 py-1 rounded-full" style={{ backgroundColor: `${color}30`, color }}>{c.badgeCost}</span>}
                       </div>
                     </div>
                     <div className="mt-4">
