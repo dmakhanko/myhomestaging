@@ -6,6 +6,7 @@ import { Calendar } from "lucide-react";
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import ReviewBlock, { findReview } from "@/components/ReviewBlock";
+import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
 
 // photoMeta (необязательно): { [url]: { alt, w, h } } — своё описание фото и next/image (WebP/AVIF, нужный размер).
 function Thumb({ url, alt, meta }) {
@@ -46,6 +47,7 @@ function PhotoSections({ post, postTitle }) {
       {photos.map((url, idx) => (
         <div key={idx} className="relative overflow-hidden bg-[#E8DED6] aspect-[4/3]">
           <Thumb url={url} meta={meta} alt={`Хоумстейджинг ${postTitle} — фото ${idx + 1}`} />
+          {isBeforePhoto(url, post) && <BeforeBadge />}
         </div>
       ))}
     </div>

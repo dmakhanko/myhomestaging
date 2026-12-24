@@ -7,6 +7,7 @@ import { ArrowLeft, Calendar, ExternalLink } from "lucide-react";
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import ReviewBlock, { findReview } from "@/components/ReviewBlock";
+import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
@@ -88,6 +89,7 @@ export default function BlogPostClient({ content, post }) {
                     ) : (
                       <img src={url} alt={alt} className="h-64 w-full object-cover" loading={idx < 2 ? "eager" : "lazy"} />
                     )}
+                    {isBeforePhoto(url, post) && <BeforeBadge />}
                   </div>
                 );
               })}
