@@ -6,6 +6,7 @@ import { ArrowRight, Phone, Send, MessageCircle } from "lucide-react";
 
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
+import { reachGoal } from "@/components/YandexMetrika";
 import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
 import { api } from "@/lib/api";
 
@@ -181,6 +182,7 @@ export default function LandingClient({ content }) {
         website: form.website,
       });
       setForm({ name: "", phone: "", message: "", service: "", website: "" });
+      reachGoal("lead");
       toast.success("Заявка отправлена! Мы свяжемся с вами в ближайшее время.");
     } catch {
       toast.error("Не удалось отправить заявку. Попробуйте позже или позвоните нам.");

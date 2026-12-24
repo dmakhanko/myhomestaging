@@ -2,6 +2,7 @@ import "./globals.css";
 import localFont from "next/font/local";
 import { ThemeProvider } from "@/components/theme-provider";
 import { Toaster } from "@/components/ui/sonner";
+import YandexMetrika from "@/components/YandexMetrika";
 
 const manrope = localFont({
   src: [
@@ -90,6 +91,7 @@ export default function RootLayout({ children }) {
           {children}
           <Toaster richColors closeButton />
         </ThemeProvider>
+        <YandexMetrika />
       </body>
     </html>
   );
