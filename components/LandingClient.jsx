@@ -6,6 +6,7 @@ import { ArrowRight, Phone, Send, MessageCircle } from "lucide-react";
 
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
+import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
 import { api } from "@/lib/api";
 
 import { Button } from "@/components/ui/button";
@@ -31,13 +32,15 @@ const serviceColors = [
 ];
 
 // photoMeta (необязательно): { [url]: { alt, w, h } } — описание фото для поиска; без него — общий alt.
-const BeforeAfter = ({ beforeLabel, afterLabel, beforeUrl, afterUrl, projectTitle, photoMeta }) => (
+// card — объект целиком: по нему решаем, какое из двух фото настоящее «до» (подпись «ДО»).
+const BeforeAfter = ({ beforeLabel, afterLabel, beforeUrl, afterUrl, projectTitle, photoMeta, card }) => (
   <div className="grid gap-3 grid-cols-2">
     <div className="relative">
       <div className="relative aspect-[3/4] overflow-hidden bg-[#E8DED6]">
         {beforeUrl ? (
           <Image src={beforeUrl} alt={photoMeta?.[beforeUrl]?.alt || `Хоум стейджинг квартиры в Москве — ${(beforeLabel || "").toLowerCase()}${projectTitle ? `, ${projectTitle}` : ""}`} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
         ) : null}
+        {isBeforePhoto(beforeUrl, card) && <BeforeBadge />}
       </div>
     </div>
     <div className="relative">
@@ -45,6 +48,7 @@ const BeforeAfter = ({ beforeLabel, afterLabel, beforeUrl, afterUrl, projectTitl
         {afterUrl ? (
           <Image src={afterUrl} alt={photoMeta?.[afterUrl]?.alt || `Комплектация квартиры в Москве — ${(afterLabel || "").toLowerCase()} после подготовки${projectTitle ? `, ${projectTitle}` : ""}`} fill className="object-cover" sizes="(max-width: 1024px) 50vw, 25vw" />
         ) : null}
+        {isBeforePhoto(afterUrl, card) && <BeforeBadge />}
       </div>
     </div>
   </div>
@@ -392,6 +396,7 @@ export default function LandingClient({ content }) {
                         afterUrl={c.afterUrl || dummyImages.afterUrl}
                         projectTitle={c.title}
                         photoMeta={c.photoMeta}
+                        card={c}
                       />
                     </div>
                     <div className="mt-3 text-sm text-[#4A4A4A]">{c.payoffLine}</div>

@@ -7,8 +7,9 @@ import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import ReviewBlock, { findReview } from "@/components/ReviewBlock";
+import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
 
-function Lightbox({ photos, alts, startIdx, onClose }) {
+function Lightbox({ photos, alts, befores, startIdx, onClose }) {
   const [idx, setIdx] = useState(startIdx);
   const prev = () => setIdx((i) => (i - 1 + photos.length) % photos.length);
   const next = () => setIdx((i) => (i + 1) % photos.length);
@@ -28,7 +29,10 @@ function Lightbox({ photos, alts, startIdx, onClose }) {
           </button>
         </>
       )}
-      <img src={photos[idx]} alt={alts?.[idx] || `Фото ${idx + 1}`} className="max-h-[90vh] max-w-[90vw] object-contain" onClick={(e) => e.stopPropagation()} />
+      <div className="relative" onClick={(e) => e.stopPropagation()}>
+        <img src={photos[idx]} alt={alts?.[idx] || `Фото ${idx + 1}`} className="block max-h-[90vh] max-w-[90vw] object-contain" />
+        {befores?.[idx] && <BeforeBadge />}
+      </div>
       <div className="absolute bottom-4 text-white/60 text-sm">{idx + 1} / {photos.length}</div>
     </div>
   );
@@ -49,6 +53,7 @@ function ProjectPhotos({ card, dummyImages }) {
   // (WebP/AVIF под ширину экрана, без прыжков вёрстки); без них — как раньше, обычным <img>.
   const meta = card.photoMeta || {};
   const alts = photos.map((url, i) => meta[url]?.alt || `${card.title} — фото ${i + 1}`);
+  const befores = photos.map((url) => isBeforePhoto(url, card));
 
   if (photos.length === 0) return null;
 
@@ -65,11 +70,12 @@ function ProjectPhotos({ card, dummyImages }) {
               ) : (
                 <img src={url} alt={alts[i]} className={cls} loading="lazy" />
               )}
+              {befores[i] && <BeforeBadge />}
             </button>
           );
         })}
       </div>
-      {lightbox !== null && <Lightbox photos={photos} alts={alts} startIdx={lightbox} onClose={() => setLightbox(null)} />}
+      {lightbox !== null && <Lightbox photos={photos} alts={alts} befores={befores} startIdx={lightbox} onClose={() => setLightbox(null)} />}
     </>
   );
 }

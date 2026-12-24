@@ -6,6 +6,7 @@ import { Calendar } from "lucide-react";
 import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import ReviewBlock, { findReview } from "@/components/ReviewBlock";
+import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
 
 // photoMeta (необязательно): { [url]: { alt, w, h } } — своё описание фото и next/image (WebP/AVIF, нужный размер).
 function Thumb({ url, alt, meta }) {
@@ -25,12 +26,12 @@ function PhotoSections({ post, postTitle }) {
       <div className="mt-6 space-y-4">
         {sections.map((section, si) => (
           <div key={si}>
-            <div className="mb-2 text-xs font-semibold tracking-wider uppercase text-[#787878]">{section.label}</div>
             <div className="grid gap-2 grid-cols-2 sm:grid-cols-3">
               {(section.urls || []).map((url, idx) => (
                 <div key={idx} className="relative overflow-hidden bg-[#E8DED6] aspect-[4/3]">
                   <Thumb url={url} meta={meta} alt={`Хоумстейджинг ${postTitle} — ${section.label.toLowerCase()}, фото ${idx + 1}`} />
-                  <div className="absolute top-2 left-2 bg-white/90 backdrop-blur-sm px-2 py-1 text-xs font-semibold tracking-wider text-[#333333] uppercase">{section.label}</div>
+                  {/* На фото — только «ДО» (решение 24.12): «После» не подписываем нигде. */}
+                  {isBeforePhoto(url, post) && <BeforeBadge />}
                 </div>
               ))}
             </div>
@@ -46,6 +47,7 @@ function PhotoSections({ post, postTitle }) {
       {photos.map((url, idx) => (
         <div key={idx} className="relative overflow-hidden bg-[#E8DED6] aspect-[4/3]">
           <Thumb url={url} meta={meta} alt={`Хоумстейджинг ${postTitle} — фото ${idx + 1}`} />
+          {isBeforePhoto(url, post) && <BeforeBadge />}
         </div>
       ))}
     </div>
