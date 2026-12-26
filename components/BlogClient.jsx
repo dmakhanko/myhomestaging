@@ -7,6 +7,7 @@ import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import ReviewBlock, { findReview } from "@/components/ReviewBlock";
 import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
+import LeadCta, { CaseCtaButton } from "@/components/LeadCta";
 
 // photoMeta (необязательно): { [url]: { alt, w, h } } — своё описание фото и next/image (WebP/AVIF, нужный размер).
 function Thumb({ url, alt, meta }) {
@@ -110,9 +111,13 @@ export default function BlogClient({ content }) {
                   ))}
                 </div>
               )}
+
+              <CaseCtaButton title={post.title} className="mt-6" />
             </article>
           ))}
         </div>
+
+        {publishedPosts.length > 0 && <LeadCta className="mt-12" />}
 
         <footer className="mt-14 border-t border-[#E6E1D7] py-8">
           <div className="flex items-center justify-between">

@@ -8,6 +8,8 @@ import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import { reachGoal } from "@/components/YandexMetrika";
 import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
+import CaseBadges, { BUDGET_NOTE, keepNumbersTogether } from "@/components/CaseBadges";
+import { LEAD_CTA_TEXT, takeLeadTopic } from "@/components/LeadCta";
 import { api } from "@/lib/api";
 
 import { Button } from "@/components/ui/button";
@@ -115,7 +117,9 @@ export default function LandingClient({ content }) {
 
   const refMap = useRef({});
   const [activeSection, setActiveSection] = useState("about");
-  const [form, setForm] = useState({ name: "", phone: "", message: "", service: "", website: "" });
+  // service — выбранная услуга или проект, с которого пришли (serviceLabel: «Услуга» по умолчанию / «Как в проекте»).
+  const emptyForm = { name: "", phone: "", message: "", service: "", serviceLabel: "", website: "" };
+  const [form, setForm] = useState(emptyForm);
   const [submitting, setSubmitting] = useState(false);
 
   const brand = content?.brand || {};
@@ -152,6 +156,12 @@ export default function LandingClient({ content }) {
     return () => observers.forEach((obs) => obs.disconnect());
   }, []);
 
+  // Пришли кнопкой «Обсудить похожую квартиру» из портфолио или блога — подставляем проект в форму.
+  useEffect(() => {
+    const topic = takeLeadTopic();
+    if (topic) setForm((p) => ({ ...p, service: topic.value, serviceLabel: topic.label }));
+  }, []);
+
   const scrollToId = useCallback((id) => {
     if (id === "blog") { router.push("/blog"); return; }
     if (id === "portfolio") { router.push("/portfolio"); return; }
@@ -163,7 +173,7 @@ export default function LandingClient({ content }) {
   }, [router]);
 
   const scrollToContactWithService = useCallback((serviceTitle) => {
-    setForm((p) => ({ ...p, service: serviceTitle }));
+    setForm((p) => ({ ...p, service: serviceTitle, serviceLabel: "" }));
     setTimeout(() => {
       const el = refMap.current?.["contact"];
       if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -178,10 +188,12 @@ export default function LandingClient({ content }) {
       await api.post("/leads", {
         name: form.name.trim(),
         phone: form.phone.trim(),
-        message: form.service ? `[${form.service}] ${form.message.trim()}` : form.message.trim(),
+        message: form.service
+          ? `[${form.serviceLabel ? `${form.serviceLabel}: ` : ""}${form.service}] ${form.message.trim()}`
+          : form.message.trim(),
         website: form.website,
       });
-      setForm({ name: "", phone: "", message: "", service: "", website: "" });
+      setForm(emptyForm);
       reachGoal("lead");
       toast.success("Заявка отправлена! Мы свяжемся с вами в ближайшее время.");
     } catch {
@@ -316,7 +328,7 @@ export default function LandingClient({ content }) {
         </section>
 
         {/* Contact */}
-        <section ref={setRef("contact")} id="contact" className="mt-10">
+        <section ref={setRef("contact")} id="contact" className="mt-10 scroll-mt-24">
           <div className="m3-card overflow-hidden">
             <div className="p-8 sm:p-10 grid gap-8 lg:grid-cols-2">
               <div>
@@ -347,9 +359,9 @@ export default function LandingClient({ content }) {
                   <Input value={form.name} onChange={(e) => setForm((p) => ({ ...p, name: e.target.value }))} placeholder="Имя" className="rounded-xl border-[#E6E1D7] bg-white placeholder:text-[#787878] h-12" disabled={submitting} />
                   {form.service && (
                     <div className="flex items-center gap-2 rounded-xl border border-[#E6E1D7] px-3 py-2">
-                      <span className="text-xs text-[#787878]">Услуга:</span>
+                      <span className="shrink-0 text-xs text-[#787878]">{form.serviceLabel || "Услуга"}:</span>
                       <span className="text-sm text-[#333333] font-medium">{form.service}</span>
-                      <button type="button" onClick={() => setForm((p) => ({ ...p, service: "" }))} className="ml-auto text-[#787878] hover:text-[#333333]">✕</button>
+                      <button type="button" aria-label="Убрать" onClick={() => setForm((p) => ({ ...p, service: "", serviceLabel: "" }))} className="ml-auto text-[#787878] hover:text-[#333333]">✕</button>
                     </div>
                   )}
                   <Input value={form.phone} onChange={(e) => setForm((p) => ({ ...p, phone: e.target.value }))} placeholder="Телефон *" className="rounded-xl border-[#E6E1D7] bg-white placeholder:text-[#787878] h-12" disabled={submitting} />
@@ -374,6 +386,13 @@ export default function LandingClient({ content }) {
             <h2 className="font-display text-2xl tracking-tight text-[#333333] sm:text-3xl">
               {portfolio.title}
             </h2>
+            <p className="mt-2 text-sm text-[#787878]">
+              {BUDGET_NOTE}{" "}
+              <button type="button" className="underline underline-offset-2 hover:text-[#333333]" onClick={() => scrollToId("services")}>
+                «Услуги и цены»
+              </button>
+              .
+            </p>
             <div className="mt-6 grid gap-6 lg:grid-cols-2">
               {(portfolio.cards || []).map((c, idx) => {
                 const portfolioColors = ["#D8CCE3", "#A8C7A1", "#E8A05B", "#9FB5B5"];
@@ -383,12 +402,9 @@ export default function LandingClient({ content }) {
                     <div className="flex flex-wrap items-start justify-between gap-3">
                       <div>
                         <div className="text-base font-medium text-[#333333]">{c.title}</div>
-                        <div className="mt-1 text-sm text-[#4A4A4A]">{c.desc}</div>
+                        <div className="mt-1 text-sm text-[#4A4A4A]">{keepNumbersTogether(c.desc)}</div>
                       </div>
-                      <div className="flex items-center gap-2">
-                        {c.badgeTime && <span className="text-xs px-2 py-1 rounded-full" style={{ backgroundColor: `${color}30`, color }}>{c.badgeTime}</span>}
-                        {c.badgeCost && <span className="text-xs px-2 py-1 rounded-full" style={{ backgroundColor: `${color}30`, color }}>{c.badgeCost}</span>}
-                      </div>
+                      <CaseBadges card={c} color={color} />
                     </div>
                     <div className="mt-4">
                       <BeforeAfter
@@ -401,7 +417,7 @@ export default function LandingClient({ content }) {
                         card={c}
                       />
                     </div>
-                    <div className="mt-3 text-sm text-[#4A4A4A]">{c.payoffLine}</div>
+                    {c.payoffLine && <div className="mt-3 text-sm text-[#4A4A4A]">{keepNumbersTogether(c.payoffLine)}</div>}
                   </div>
                 );
               })}
@@ -441,6 +457,17 @@ export default function LandingClient({ content }) {
                   </div>
                 );
               })}
+            </div>
+            {/* Раньше главная заканчивалась без кнопки: форма стоит выше объектов. */}
+            <div className="mt-6 flex flex-col items-start gap-3 border-t border-[#E6E1D7] pt-6 sm:flex-row sm:items-center sm:justify-between">
+              <p className="text-sm text-[#4A4A4A]">{LEAD_CTA_TEXT}</p>
+              <Button
+                className="shrink-0 rounded-xl bg-[#333333] px-6 py-5 text-sm font-medium text-white hover:bg-[#1a1a1a]"
+                onClick={() => scrollToId("contact")}
+              >
+                Оставить заявку
+                <ArrowRight className="ml-2 h-4 w-4" />
+              </Button>
             </div>
           </div>
         </section>

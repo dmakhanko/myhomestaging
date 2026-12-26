@@ -8,6 +8,7 @@ import Image from "next/image";
 import SiteHeader from "@/components/SiteHeader";
 import ReviewBlock, { findReview } from "@/components/ReviewBlock";
 import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
+import LeadCta from "@/components/LeadCta";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
@@ -135,6 +136,8 @@ export default function BlogPostClient({ content, post }) {
             )}
           </Card>
         </article>
+
+        <LeadCta topic={post.title} className="mt-12" />
 
         <footer className="mt-14 border-t border-[#E6E1D7] py-8">
           <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
