@@ -66,7 +66,7 @@ const professionalServiceJsonLd = {
     name: "Москва и Московская область",
   },
   serviceType: "Хоумстейджинг",
-  priceRange: "от 400 000 ₽",
+  priceRange: "от 30 000 ₽",
   founder: {
     "@type": "Person",
     name: "Оксана Фурсова",

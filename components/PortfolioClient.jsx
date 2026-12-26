@@ -8,6 +8,8 @@ import SiteHeader from "@/components/SiteHeader";
 import { Button } from "@/components/ui/button";
 import ReviewBlock, { findReview } from "@/components/ReviewBlock";
 import BeforeBadge, { isBeforePhoto } from "@/components/BeforeBadge";
+import CaseBadges, { BUDGET_NOTE, keepNumbersTogether } from "@/components/CaseBadges";
+import LeadCta, { CaseCtaButton } from "@/components/LeadCta";
 
 function Lightbox({ photos, alts, befores, startIdx, onClose }) {
   const [idx, setIdx] = useState(startIdx);
@@ -122,6 +124,13 @@ export default function PortfolioClient({ content }) {
         </button>
 
         <h1 className="font-display text-3xl tracking-tight text-[#333333] sm:text-4xl">Портфолио</h1>
+        <p className="mt-2 text-sm text-[#787878]">
+          {BUDGET_NOTE}{" "}
+          <button type="button" className="underline underline-offset-2 hover:text-[#333333]" onClick={() => router.push("/#services")}>
+            «Услуги и цены»
+          </button>
+          .
+        </p>
 
         <div className="mt-8 space-y-8">
           {(portfolio.cards || []).map((c, idx) => {
@@ -131,28 +140,20 @@ export default function PortfolioClient({ content }) {
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div>
                     <div className="text-lg font-semibold text-[#333333]">{c.title}</div>
-                    <div className="mt-1 text-sm text-[#4A4A4A]">{c.desc}</div>
+                    <div className="mt-1 text-sm text-[#4A4A4A]">{keepNumbersTogether(c.desc)}</div>
                   </div>
-                  <div className="flex items-center gap-2">
-                    {c.badgeTime && <span className="text-xs px-2.5 py-1 rounded-full" style={{ backgroundColor: `${color}30`, color }}>{c.badgeTime}</span>}
-                    {c.badgeCost && <span className="text-xs px-2.5 py-1 rounded-full" style={{ backgroundColor: `${color}30`, color }}>{c.badgeCost}</span>}
-                  </div>
+                  <CaseBadges card={c} color={color} className="px-2.5 py-1" />
                 </div>
                 <ProjectPhotos card={c} dummyImages={dummyImages} />
-                {c.payoffLine && <div className="mt-4 text-sm text-[#4A4A4A]">{c.payoffLine}</div>}
+                {c.payoffLine && <div className="mt-4 text-sm text-[#4A4A4A]">{keepNumbersTogether(c.payoffLine)}</div>}
                 <ReviewBlock review={findReview(content, { cardId: c.id })} className="mt-6" />
+                <CaseCtaButton title={c.title} className="mt-6" />
               </div>
             );
           })}
         </div>
 
-        <div className="mt-10 text-center">
-          <p className="text-sm text-[#787878]">Хотите обсудить ваш объект?</p>
-          <Button className="mt-3 rounded-full bg-[#333333] px-8 py-5 text-sm font-medium text-white hover:bg-[#1a1a1a]" onClick={() => router.push("/#contact")}>
-            Связаться со мной
-            <ArrowRight className="ml-2 h-4 w-4" />
-          </Button>
-        </div>
+        <LeadCta className="mt-10" />
       </main>
     </div>
   );
