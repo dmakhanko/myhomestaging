@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "sync-fallback": "node scripts/sync-fallback.mjs"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.2.9",

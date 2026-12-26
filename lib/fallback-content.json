@@ -1,0 +1,874 @@
+{
+  "updatedAt": "2026-12-26T15:54:10.833Z",
+  "content": {
+    "seo": {
+      "title": "Квартирный стилист — хоумстейджинг",
+      "description": "Хоумстейджинг. Быстро и недорого подготовлю вашу квартиру для аренды или быстрой продажи. Комплектация, меблировка, декорирование.",
+      "keywords": "хоумстейджинг, хоум стейджинг, подготовка квартиры, аренда, продажа, Москва",
+      "ogTitle": "Квартирный стилист — хоумстейджинг",
+      "ogDescription": "Подготовка квартиры для аренды или быстрой продажи. Комплектация, меблировка, декорирование.",
+      "ogImage": "",
+      "yandexVerification": "",
+      "googleVerification": "",
+      "canonical": "https://myhomestaging.ru",
+      "blockTitle": "Хоумстейджинг в Москве",
+      "blockContent": "Подготовка квартиры к сдаче в аренду или к быстрой продаже. Комплектация, меблировка, полное сопровождение процесса под ключ."
+    },
+    "brand": {
+      "name": "Квартирный стилист",
+      "logoUrl": "/fallback-media/69ea79ab7e6aec350243b8cc.png",
+      "person": "Оксана Фурсова",
+      "role": "дипломированный хоумстейджер и колорист",
+      "headerPhoneDisplay": "+7(926)718-14-00",
+      "headerPhoneRaw": "+7(926)718-14-00",
+      "contactPhoneDisplay": "+7(926)718-14-00",
+      "contactPhoneRaw": "+7(926)718-14-00",
+      "telegramHandle": "Квартирный стилист",
+      "telegramUrl": "https://t.me/kvartirniystylist",
+      "whatsappUrl": "https://wa.me/79037187047",
+      "telegramChannelUrl": "https://t.me/kvartirniystylist"
+    },
+    "nav": [
+      {
+        "id": "about",
+        "label": "ОБО МНЕ"
+      },
+      {
+        "id": "services",
+        "label": "УСЛУГИ И ЦЕНЫ"
+      },
+      {
+        "id": "how",
+        "label": "КАК ЭТО РАБОТАЕТ"
+      },
+      {
+        "id": "portfolio",
+        "label": "ПОРТФОЛИО"
+      },
+      {
+        "id": "contact",
+        "label": "КОНТАКТЫ"
+      }
+    ],
+    "hero": {
+      "h1": "Хоумстейджинг. Быстро подготовлю вашу квартиру для сдачи в аренду или продажи",
+      "subline": "Комплектация, меблировка, декорирование: 3–6 недель",
+      "statCards": [
+        {
+          "value": "+20%",
+          "label": "к стоимости\nаренды"
+        },
+        {
+          "value": "+5–15%",
+          "label": "к стоимости\nпродажи"
+        },
+        {
+          "value": "Гораздо быстрее",
+          "label": "сдать / продать"
+        }
+      ],
+      "photoLabel": "Фото Оксаны",
+      "photoUrl": "/fallback-media/69c027674060895d1ec2901c.jpg",
+      "about": [
+        "Оксана Фурсова — дипломированный хоумстейджер и\nколорист. Превращу вашу квартиру в уютное и\nгармоничное пространство.",
+        "Посетители с большей вероятностью захотят ее снять или\nкупить. А фотографии квартиры на досках объявлений\nгарантированно выделят ее на фоне аналогов."
+      ]
+    },
+    "servicesSection": {
+      "title": "Мои услуги",
+      "pricesLabel": "Цены",
+      "dropdownLabel": "Студия",
+      "cta": "Обсудить",
+      "priceOptions": [
+        {
+          "key": "studio",
+          "label": "Студия"
+        },
+        {
+          "key": "1k",
+          "label": "1-комнатная"
+        },
+        {
+          "key": "2k",
+          "label": "2-комнатная"
+        },
+        {
+          "key": "3k",
+          "label": "3-комнатная"
+        }
+      ],
+      "prices": {
+        "new": {
+          "studio": "140 000 ₽",
+          "1k": "170 000 ₽",
+          "2k": "190 000 ₽",
+          "3k": "210 000 ₽"
+        },
+        "old": {
+          "studio": "от 30 000 ₽",
+          "1k": "",
+          "2k": "",
+          "3k": ""
+        },
+        "online": {
+          "studio": "",
+          "1k": "",
+          "2k": "",
+          "3k": ""
+        }
+      },
+      "cards": [
+        {
+          "key": "new",
+          "title": "Полная комплектация пустой квартиры с ремонтом от застройщика",
+          "desc": "Для квартир со строительным ремонтом без мебели.",
+          "bullets": [
+            "Комплектация, меблировка и декорирование под ключ.",
+            "2D дизайн-проект каждой комнаты.",
+            "План расстановки мебели.",
+            "Подбор мебели, текстиля, декора и техники — со ссылками и ценами.",
+            "Полный контроль всех процессов, включая приём товаров на объекте, сборку мебели и установку техники.",
+            "Профессиональная фотосъёмка интерьера для размещения на досках объявлений."
+          ]
+        },
+        {
+          "key": "old",
+          "title": "Частичное декорирование уже обустроенной квартиры",
+          "desc": "Для квартир с ремонтом и мебелью.",
+          "bullets": [
+            "Точечные улучшения без полноценного ремонта.",
+            "Эргономичная расстановка мебели, удаление лишних предметов.",
+            "Декорирование: добавление текстиля (занавески, покрывала и т.п.) или аксессуаров.",
+            "При необходимости — закупка отдельных предметов мебели и декора.",
+            "Профессиональная фотосъёмка интерьера для размещения объекта на досках объявлений."
+          ]
+        },
+        {
+          "key": "online",
+          "title": "Онлайн-проект",
+          "desc": "Инструкция «сделай сам», разработанная\nиндивидуально для вашей квартиры",
+          "bullets": [
+            "Вы получаете 2D дизайн-проект каждой комнаты.",
+            "И смету со ссылками на товары, указанные в\nпроекте: мебель, текстиль, элементы декора.",
+            "Далее вы реализуете проект самостоятельно.",
+            "Онлайн-поддержка в течение 4-х недель."
+          ]
+        }
+      ]
+    },
+    "portfolio": {
+      "title": "Объекты",
+      "cards": [
+        {
+          "id": "mikhaylovskiy-park-1",
+          "title": "ЖК «Михайловский парк», Москва — обновление квартиры",
+          "desc": "Квартира 51 м² с отделкой от застройщика и старой мебелью. Обновление интерьера без перепланировки.",
+          "badgeTime": "",
+          "badgeCost": "~1 762 000 ₽",
+          "beforeLabel": "До",
+          "afterLabel": "После",
+          "payoffLine": "",
+          "beforeUrl": "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-21-gostinaya-do.jpg",
+          "afterUrl": "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-01-gostinaya-divan.jpg",
+          "photos": [
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-01-gostinaya-divan.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-02-gostinaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-03-stellazh.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-04-stellazh-podsvetka.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-05-spalnya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-06-rabochee-mesto.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-07-rabochee-mesto-kreslo.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-08-vannaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-09-prihozhaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-10-prihozhaya-garderobnaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-11-garderobnaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-12-garderobnaya-yashchiki.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-13-konsol-dekor.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-14-spalnya-detal.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-26-gostinaya-vid-do.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-22-spalnya-do.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-27-prihozhaya-koridor-do.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-28-tv-zona-do.jpg"
+          ],
+          "photoMeta": {
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-01-gostinaya-divan.jpg": {
+              "alt": "Гостиная после обновления: светлый диван, торшер и пейзаж на стене, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-02-gostinaya.jpg": {
+              "alt": "Гостиная целиком: диван, ТВ-зона, шторы на скрытых карнизах, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-03-stellazh.jpg": {
+              "alt": "Стеклянный стеллаж с декором рядом с ТВ-тумбой, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-04-stellazh-podsvetka.jpg": {
+              "alt": "Стеллаж с подсветкой в гостиной, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-05-spalnya.jpg": {
+              "alt": "Спальня: кровать с мягким изголовьем, текстиль в оливковых тонах, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-06-rabochee-mesto.jpg": {
+              "alt": "Рабочее место у окна: оливковый стол, кресло и лампа, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-07-rabochee-mesto-kreslo.jpg": {
+              "alt": "Рабочее место: мягкое кресло и стол у окна, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-08-vannaya.jpg": {
+              "alt": "Ванная после частичной замены плитки: зеркало с подсветкой, стиральная машина под раковиной, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-09-prihozhaya.jpg": {
+              "alt": "Прихожая: консоль с декором и зелёный пуф, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-10-prihozhaya-garderobnaya.jpg": {
+              "alt": "Вид из прихожей на гардеробную, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-11-garderobnaya.jpg": {
+              "alt": "Гардеробная с подсветкой, ящиками и зеркалом, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-12-garderobnaya-yashchiki.jpg": {
+              "alt": "Гардеробная: выдвижные ящики и полки, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-13-konsol-dekor.jpg": {
+              "alt": "Консоль с вазами и картиной — деталь интерьера, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-14-spalnya-detal.jpg": {
+              "alt": "Спальня: прикроватная лампа и подушки — деталь, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-21-gostinaya-do.jpg": {
+              "alt": "Гостиная до обновления: старый угловой диван и пустые стены, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-22-spalnya-do.jpg": {
+              "alt": "Спальня до обновления: кровать, обои с принтом и тёмные шторы, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-23-rabochee-mesto-do.jpg": {
+              "alt": "Рабочее место до обновления: белый стол и складной стул у окна, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-24-vannaya-do.jpg": {
+              "alt": "Ванная до обновления: отделка от застройщика, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-25-prihozhaya-do.jpg": {
+              "alt": "Прихожая до обновления: вешалка с зеркалом и пуф, ЖК «Михайловский парк»",
+              "w": 870,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-26-gostinaya-vid-do.jpg": {
+              "alt": "Гостиная до обновления: вид целиком, угловой диван и ТВ-тумба, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-27-prihozhaya-koridor-do.jpg": {
+              "alt": "Прихожая до обновления: коридор с вешалкой и белым столом, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-28-tv-zona-do.jpg": {
+              "alt": "ТВ-зона до обновления: белая тумба и открытый стеллаж, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            }
+          }
+        },
+        {
+          "id": "kedrova-1",
+          "title": "Улица Кедрова, Москва — для долгосрочной аренды",
+          "desc": "Отделка от застройщика. Сдана за 95 000 ₽ с первого показа. Объявление провисело 2 дня.",
+          "badgeTime": "20 дней",
+          "badgeCost": "~740 000 ₽",
+          "beforeLabel": "До",
+          "afterLabel": "После",
+          "payoffLine": "Разница в арендной ставке: +10 000 ₽/мес.",
+          "beforeUrl": "/fallback-media/69eb2fe99aef060482db625b.jpg",
+          "afterUrl": "/fallback-media/69bd614232f7b30c1614054e.jpg",
+          "photos": [
+            "/fallback-media/69bd74a60df8bad4cf047244.webp",
+            "/fallback-media/69bd74ac0df8bad4cf047246.webp",
+            "/fallback-media/69bd74b10df8bad4cf047248.webp",
+            "/fallback-media/69bd74ca0df8bad4cf04724c.webp",
+            "/fallback-media/69bd74e40df8bad4cf04724e.webp",
+            "/portfolio/kedrova/kedrova-do-1.jpg",
+            "/portfolio/kedrova/kedrova-do-2.jpg",
+            "/portfolio/kedrova/kedrova-do-3.jpg"
+          ],
+          "photoSections": [
+            {
+              "label": "До",
+              "urls": [
+                "/portfolio/kedrova/kedrova-do-1.jpg",
+                "/portfolio/kedrova/kedrova-do-2.jpg",
+                "/portfolio/kedrova/kedrova-do-3.jpg"
+              ]
+            },
+            {
+              "label": "После",
+              "urls": [
+                "/portfolio/kedrova/kedrova-posle-1.jpg",
+                "/portfolio/kedrova/kedrova-posle-2.jpg",
+                "/portfolio/kedrova/kedrova-posle-3.jpg",
+                "/portfolio/kedrova/kedrova-posle-4.jpg",
+                "/portfolio/kedrova/kedrova-posle-5.jpg",
+                "/portfolio/kedrova/kedrova-posle-6.jpg"
+              ]
+            }
+          ],
+          "photoMeta": {
+            "/portfolio/kedrova/kedrova-do-1.jpg": {
+              "alt": "Комната до хоумстейджинга: пустая, с отделкой от застройщика, улица Кедрова",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/kedrova/kedrova-do-2.jpg": {
+              "alt": "Ванная до хоумстейджинга: отделка от застройщика, улица Кедрова",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/kedrova/kedrova-do-3.jpg": {
+              "alt": "Вторая комната до хоумстейджинга: пустая, без мебели, улица Кедрова",
+              "w": 960,
+              "h": 1280
+            }
+          }
+        },
+        {
+          "id": "dmitrovskoe-nebo-1",
+          "title": "ЖК «Дмитровское небо», Москва — для долгосрочной аренды",
+          "desc": "Квартира 40,1 м² с отделкой от застройщика. Полная комплектация под долгосрочную аренду.",
+          "badgeTime": "60 дней",
+          "badgeCost": "~773 000 ₽",
+          "beforeLabel": "До",
+          "afterLabel": "После",
+          "payoffLine": "Технику заказчик купил заранее — в бюджет она не входит.",
+          "beforeUrl": "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-00-gostinaya-divan.jpg",
+          "afterUrl": "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-01-spalnya-vertikal.jpg",
+          "photos": [
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-00-gostinaya-divan.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-01-spalnya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-02-gostinaya-kuhnya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-03-obedennaya-zona.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-04-kuhnya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-05-spalnya-tekstil.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-06-vannaya-zerkalo.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-07-vannaya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-09-divan-u-okna.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-10-tv-zona.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-11-prihozhaya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-12-spalnya-posle.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-21-spalnya-do.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-22-gostinaya-do.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-23-prihozhaya-do.jpg"
+          ],
+          "photoMeta": {
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-00-gostinaya-divan.jpg": {
+              "alt": "Гостиная после хоумстейджинга: диван с пледом и картиной, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-01-spalnya.jpg": {
+              "alt": "Спальня с кроватью и прикроватными светильниками после комплектации, ЖК «Дмитровское небо»",
+              "w": 1600,
+              "h": 1204
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-02-gostinaya-kuhnya.jpg": {
+              "alt": "Гостиная-кухня: диван, кофейный столик и обеденная зона после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-03-obedennaya-zona.jpg": {
+              "alt": "Обеденная зона с круглым столом и стульями, квартира под аренду в ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-04-kuhnya.jpg": {
+              "alt": "Кухня с холодильником и встроенной техникой после комплектации, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-05-spalnya-tekstil.jpg": {
+              "alt": "Спальня с текстилем в оливковых тонах после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-06-vannaya-zerkalo.jpg": {
+              "alt": "Ванная: раковина и зеркало с подсветкой после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-07-vannaya.jpg": {
+              "alt": "Ванная со стиральной машиной и тумбой после комплектации, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-08-gostinaya-obedennaya-zona.jpg": {
+              "alt": "Гостиная с обеденной зоной и торшером, квартира под долгосрочную аренду, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-09-divan-u-okna.jpg": {
+              "alt": "Диван с подушками и столиком у окна после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-10-tv-zona.jpg": {
+              "alt": "ТВ-зона с комодом и рабочим столом после комплектации, ЖК «Дмитровское небо»",
+              "w": 1600,
+              "h": 1204
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-11-prihozhaya.jpg": {
+              "alt": "Прихожая с зеркальной дверью и шкафом после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-12-spalnya-posle.jpg": {
+              "alt": "Спальня после комплектации: кровать, шторы и люстра, ЖК «Дмитровское небо»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-21-spalnya-do.jpg": {
+              "alt": "Спальня до хоумстейджинга: пустая комната с отделкой от застройщика, ЖК «Дмитровское небо»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-22-gostinaya-do.jpg": {
+              "alt": "Гостиная до хоумстейджинга: пустая комната с отделкой от застройщика, ЖК «Дмитровское небо»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-23-prihozhaya-do.jpg": {
+              "alt": "Прихожая до хоумстейджинга, отделка от застройщика, ЖК «Дмитровское небо»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-01-spalnya-vertikal.jpg": {
+              "alt": "Спальня с кроватью и прикроватными светильниками после комплектации, ЖК «Дмитровское небо»",
+              "w": 1200,
+              "h": 1600
+            }
+          }
+        },
+        {
+          "id": "mock-2",
+          "title": "ЖК «Саларьево парк», Москва — квартира под сдачу",
+          "desc": "После стейджинга квартира сдана за 75 000 ₽. Аналоги: 55 000 ₽.",
+          "badgeTime": "30 дней",
+          "badgeCost": "~720 000 ₽",
+          "beforeLabel": "До",
+          "afterLabel": "После",
+          "payoffLine": "",
+          "beforeUrl": "/fallback-media/69ea782f7e6aec350243b8c4.png",
+          "afterUrl": "/fallback-media/69ea78397e6aec350243b8c8.png",
+          "photos": [
+            "/fallback-media/69ea77cda242a2d177972331.png"
+          ]
+        }
+      ]
+    },
+    "processSteps": [
+      {
+        "title": "Короткий созвон или вы заполняете форму на сайте",
+        "desc": "Вы описываете свою задачу.",
+        "deliverable": ""
+      },
+      {
+        "title": "Встреча на объекте",
+        "desc": "Оцениваем помещение и задачи клиента. Определяем приблизительный бюджет исходя из задач.",
+        "deliverable": ""
+      },
+      {
+        "title": "Предлагаю концепцию и дизайн-проект",
+        "desc": "Составляю общий бюджет.",
+        "deliverable": ""
+      },
+      {
+        "title": "Реализация",
+        "desc": "Закупки, доставка, сборка, расстановка, декорирование, финальная фотосъёмка.",
+        "deliverable": ""
+      }
+    ],
+    "blog": {
+      "enabled": true,
+      "posts": [
+        {
+          "id": "mikhaylovskiy-park-case",
+          "slug": "mikhaylovskiy-park-obnovlenie-kvartiry",
+          "title": "Обновление квартиры 51 кв. м в ЖК «Михайловский парк»",
+          "excerpt": "Квартира 51 м² со стандартной отделкой от застройщика и старой мебелью. Обновили интерьер без глобальной перепланировки. Бюджет проекта: 1 762 000 ₽.",
+          "published": true,
+          "publishedAt": "2026-12-20T00:00:00.000Z",
+          "photos": [
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-01-gostinaya-divan.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-02-gostinaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-03-stellazh.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-04-stellazh-podsvetka.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-05-spalnya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-06-rabochee-mesto.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-07-rabochee-mesto-kreslo.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-08-vannaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-09-prihozhaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-10-prihozhaya-garderobnaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-11-garderobnaya.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-12-garderobnaya-yashchiki.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-13-konsol-dekor.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-14-spalnya-detal.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-26-gostinaya-vid-do.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-22-spalnya-do.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-27-prihozhaya-koridor-do.jpg",
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-28-tv-zona-do.jpg"
+          ],
+          "photoSections": [
+            {
+              "label": "До",
+              "urls": [
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-26-gostinaya-vid-do.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-22-spalnya-do.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-27-prihozhaya-koridor-do.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-28-tv-zona-do.jpg"
+              ]
+            },
+            {
+              "label": "После",
+              "urls": [
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-01-gostinaya-divan.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-02-gostinaya.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-03-stellazh.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-04-stellazh-podsvetka.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-05-spalnya.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-06-rabochee-mesto.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-07-rabochee-mesto-kreslo.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-08-vannaya.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-09-prihozhaya.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-10-prihozhaya-garderobnaya.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-11-garderobnaya.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-12-garderobnaya-yashchiki.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-13-konsol-dekor.jpg",
+                "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-14-spalnya-detal.jpg"
+              ]
+            }
+          ],
+          "photoMeta": {
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-01-gostinaya-divan.jpg": {
+              "alt": "Гостиная после обновления: светлый диван, торшер и пейзаж на стене, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-02-gostinaya.jpg": {
+              "alt": "Гостиная целиком: диван, ТВ-зона, шторы на скрытых карнизах, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-03-stellazh.jpg": {
+              "alt": "Стеклянный стеллаж с декором рядом с ТВ-тумбой, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-04-stellazh-podsvetka.jpg": {
+              "alt": "Стеллаж с подсветкой в гостиной, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-05-spalnya.jpg": {
+              "alt": "Спальня: кровать с мягким изголовьем, текстиль в оливковых тонах, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-06-rabochee-mesto.jpg": {
+              "alt": "Рабочее место у окна: оливковый стол, кресло и лампа, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-07-rabochee-mesto-kreslo.jpg": {
+              "alt": "Рабочее место: мягкое кресло и стол у окна, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-08-vannaya.jpg": {
+              "alt": "Ванная после частичной замены плитки: зеркало с подсветкой, стиральная машина под раковиной, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-09-prihozhaya.jpg": {
+              "alt": "Прихожая: консоль с декором и зелёный пуф, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-10-prihozhaya-garderobnaya.jpg": {
+              "alt": "Вид из прихожей на гардеробную, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-11-garderobnaya.jpg": {
+              "alt": "Гардеробная с подсветкой, ящиками и зеркалом, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-12-garderobnaya-yashchiki.jpg": {
+              "alt": "Гардеробная: выдвижные ящики и полки, ЖК «Михайловский парк»",
+              "w": 1068,
+              "h": 1600
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-13-konsol-dekor.jpg": {
+              "alt": "Консоль с вазами и картиной — деталь интерьера, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-14-spalnya-detal.jpg": {
+              "alt": "Спальня: прикроватная лампа и подушки — деталь, ЖК «Михайловский парк»",
+              "w": 1600,
+              "h": 1068
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-21-gostinaya-do.jpg": {
+              "alt": "Гостиная до обновления: старый угловой диван и пустые стены, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-22-spalnya-do.jpg": {
+              "alt": "Спальня до обновления: кровать, обои с принтом и тёмные шторы, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-23-rabochee-mesto-do.jpg": {
+              "alt": "Рабочее место до обновления: белый стол и складной стул у окна, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-24-vannaya-do.jpg": {
+              "alt": "Ванная до обновления: отделка от застройщика, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-25-prihozhaya-do.jpg": {
+              "alt": "Прихожая до обновления: вешалка с зеркалом и пуф, ЖК «Михайловский парк»",
+              "w": 870,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-26-gostinaya-vid-do.jpg": {
+              "alt": "Гостиная до обновления: вид целиком, угловой диван и ТВ-тумба, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-27-prihozhaya-koridor-do.jpg": {
+              "alt": "Прихожая до обновления: коридор с вешалкой и белым столом, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/mikhaylovskiy-park/mikhaylovskiy-park-28-tv-zona-do.jpg": {
+              "alt": "ТВ-зона до обновления: белая тумба и открытый стеллаж, ЖК «Михайловский парк»",
+              "w": 960,
+              "h": 1280
+            }
+          },
+          "content": "Локация: ЖК «Михайловский парк»\nПлощадь: 51 кв. м\nБюджет проекта: 1 762 000 ₽\n\nО проекте и исходных данных\nКвартира досталась новым владельцам со стандартной отделкой от застройщика и старой мебелью от предыдущих жильцов. Задача — обновить интерьер без глобальной перепланировки: сделать пространство современным, аккуратным и полностью готовым к комфортной жизни.\n\nВыполненные работы\n— Демонтаж и подготовка: освободили квартиру от старой мебели и устаревших элементов отделки.\n— Отделка стен и пола: поклеили новые обои и установили современные плинтусы по всей квартире.\n— Двери и потолки: заменили межкомнатные двери, а в натяжной потолок интегрировали скрытые карнизы для штор, что визуально вытянуло высоту комнат.\n— Ванная комната: выполнили частичную замену плитки, обновили унитаз и установили проточный водонагреватель для бесперебойного горячего водоснабжения в период сезонных отключений.\n— Электрика: полностью обновили розетки и выключатели на более надежные и эстетичные модели.\n— Меблировка и хранение: спроектировали и обустроили удобную гардеробную, а также укомплектовали квартиру новой мебелью.",
+          "socialLinks": {}
+        },
+        {
+          "id": "dmitrovskoe-nebo-case",
+          "slug": "dmitrovskoe-nebo-kvartira-pod-arendu",
+          "title": "ЖК «Дмитровское небо»: комплектация квартиры 40 м² под долгосрочную аренду",
+          "excerpt": "Квартира 40,1 м² с отделкой от застройщика. Задача — подготовить её к долгосрочной аренде. Срок: 60 дней. Бюджет: 772 819 ₽ без учёта техники.",
+          "published": true,
+          "publishedAt": "2026-12-17T00:00:00.000Z",
+          "photos": [
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-00-gostinaya-divan.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-01-spalnya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-02-gostinaya-kuhnya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-03-obedennaya-zona.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-04-kuhnya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-05-spalnya-tekstil.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-06-vannaya-zerkalo.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-07-vannaya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-09-divan-u-okna.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-10-tv-zona.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-11-prihozhaya.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-12-spalnya-posle.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-21-spalnya-do.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-22-gostinaya-do.jpg",
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-23-prihozhaya-do.jpg"
+          ],
+          "photoSections": [
+            {
+              "label": "До",
+              "urls": [
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-21-spalnya-do.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-22-gostinaya-do.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-23-prihozhaya-do.jpg"
+              ]
+            },
+            {
+              "label": "После",
+              "urls": [
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-00-gostinaya-divan.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-01-spalnya.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-02-gostinaya-kuhnya.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-03-obedennaya-zona.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-04-kuhnya.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-05-spalnya-tekstil.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-06-vannaya-zerkalo.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-07-vannaya.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-09-divan-u-okna.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-10-tv-zona.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-11-prihozhaya.jpg",
+                "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-12-spalnya-posle.jpg"
+              ]
+            }
+          ],
+          "photoMeta": {
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-00-gostinaya-divan.jpg": {
+              "alt": "Гостиная после хоумстейджинга: диван с пледом и картиной, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-01-spalnya.jpg": {
+              "alt": "Спальня с кроватью и прикроватными светильниками после комплектации, ЖК «Дмитровское небо»",
+              "w": 1600,
+              "h": 1204
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-02-gostinaya-kuhnya.jpg": {
+              "alt": "Гостиная-кухня: диван, кофейный столик и обеденная зона после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-03-obedennaya-zona.jpg": {
+              "alt": "Обеденная зона с круглым столом и стульями, квартира под аренду в ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-04-kuhnya.jpg": {
+              "alt": "Кухня с холодильником и встроенной техникой после комплектации, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-05-spalnya-tekstil.jpg": {
+              "alt": "Спальня с текстилем в оливковых тонах после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-06-vannaya-zerkalo.jpg": {
+              "alt": "Ванная: раковина и зеркало с подсветкой после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-07-vannaya.jpg": {
+              "alt": "Ванная со стиральной машиной и тумбой после комплектации, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-08-gostinaya-obedennaya-zona.jpg": {
+              "alt": "Гостиная с обеденной зоной и торшером, квартира под долгосрочную аренду, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-09-divan-u-okna.jpg": {
+              "alt": "Диван с подушками и столиком у окна после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-10-tv-zona.jpg": {
+              "alt": "ТВ-зона с комодом и рабочим столом после комплектации, ЖК «Дмитровское небо»",
+              "w": 1600,
+              "h": 1204
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-11-prihozhaya.jpg": {
+              "alt": "Прихожая с зеркальной дверью и шкафом после хоумстейджинга, ЖК «Дмитровское небо»",
+              "w": 1204,
+              "h": 1600
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-12-spalnya-posle.jpg": {
+              "alt": "Спальня после комплектации: кровать, шторы и люстра, ЖК «Дмитровское небо»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-21-spalnya-do.jpg": {
+              "alt": "Спальня до хоумстейджинга: пустая комната с отделкой от застройщика, ЖК «Дмитровское небо»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-22-gostinaya-do.jpg": {
+              "alt": "Гостиная до хоумстейджинга: пустая комната с отделкой от застройщика, ЖК «Дмитровское небо»",
+              "w": 960,
+              "h": 1280
+            },
+            "/portfolio/dmitrovskoe-nebo/dmitrovskoe-nebo-23-prihozhaya-do.jpg": {
+              "alt": "Прихожая до хоумстейджинга, отделка от застройщика, ЖК «Дмитровское небо»",
+              "w": 960,
+              "h": 1280
+            }
+          },
+          "content": "Задача: подготовить квартиру с отделкой от застройщика к долгосрочной аренде.\n\nКвартира 40,1 м² в ЖК «Дмитровское небо», Москва. До начала работ — пустые комнаты без мебели и декора.\n\nЧто было сделано:\n— гостиная с кухней: диван, обеденная зона с круглым столом, торшер, ТВ-зона с комодом и рабочим местом\n— спальня: кровать, прикроватные светильники, шторы и текстиль\n— ванная и прихожая: текстиль и декор\n— единая палитра на всю квартиру: тёплый беж, оливковый и терракотовые акценты\n\nСрок реализации: 60 дней.\nБюджет проекта: 772 819 ₽ — без учёта техники: её заказчик купил заранее.",
+          "socialLinks": {}
+        },
+        {
+          "id": "kedrova-case",
+          "slug": "kedrova-kvartira-pod-sdashu",
+          "title": "Улица Кедрова, ЮЗАО: комплектация пустой квартиры под сдачу в аренду",
+          "excerpt": "Квартира от застройщика без мебели. Задача — полная комплектация под сдачу в аренду. Срок: 20 дней. Результат: сдана за 95 000 ₽ при аналогах за 85 000 ₽.",
+          "published": true,
+          "publishedAt": "2026-02-17T00:00:00.000Z",
+          "photos": [
+            "/fallback-media/69bd6f8a138ec263973e5603.webp",
+            "/fallback-media/69bd6f91138ec263973e5605.webp",
+            "/fallback-media/69bd6f96138ec263973e5607.webp",
+            "/fallback-media/69bd6f9d138ec263973e5609.webp",
+            "/fallback-media/69bd6fa4138ec263973e560b.webp",
+            "/fallback-media/69bd6fa9138ec263973e560d.webp",
+            "/fallback-media/69bd6fc1138ec263973e560f.webp",
+            "/fallback-media/69bd7001138ec263973e5611.webp",
+            "/fallback-media/69bd701f138ec263973e5613.webp"
+          ],
+          "content": "Задача: комплектация пустой квартиры с ремонтом от застройщика под сдачу в аренду.\n\nКвартира находится в ЮЗАО Москвы, улица Кедрова. Собственник приобрёл её как инвестицию и хотел сдать как можно быстрее и дороже.\n\nЧто было сделано:\n— 2D дизайн-проект каждой комнаты\n— Подбор мебели, текстиля, декора и техники со ссылками и ценами\n— Полный контроль всех процессов: приём товаров на объекте, сборка мебели, установка техники\n— Профессиональная фотосъёмка интерьера\n\nСрок реализации: 20 дней.\nБюджет проекта: 740 000 ₽.\n\nРезультат: квартира сдана за 95 000 ₽/мес. Аналогичные квартиры в том же доме сдаются за 85 000 ₽. Разница в арендной ставке — 10 000 ₽/мес.",
+          "socialLinks": {}
+        }
+      ]
+    },
+    "reviews": [
+      {
+        "id": "avito-anna-dmitrovskoe-nebo",
+        "author": "Анна",
+        "source": "Авито",
+        "rating": 5,
+        "status": "Сделка состоялась",
+        "date": "2026-12",
+        "cardId": "dmitrovskoe-nebo-1",
+        "postSlug": "dmitrovskoe-nebo-kvartira-pod-arendu",
+        "screenshot": {
+          "url": "/reviews/avito-otzyv-anna-dmitrovskoe-nebo.png",
+          "w": 1458,
+          "h": 788
+        },
+        "text": "Хочется выразить огромную благодарность Оксане за проделанную работу!\n\nНастоящий профессионал своего дела, который подходит к работе с душой. Всё продумано до мельчайших деталей: от общей концепции до самых небольших элементов интерьера. Видно, насколько скрупулёзно, старательно и с какой любовью человек относится к своему делу. Оксана вложила в эту квартиру частичку своей души, и результат превзошёл наши ожидания. Получилось очень стильно, гармонично, уютно и при этом функционально.\n\nМы остались безумно довольны результатом и очень рады, что выбрали именно Оксану для сотрудничества.\n\nСпасибо за ваш труд, вкус, внимание к деталям и искреннюю вовлечённость! Однозначно рекомендуем!"
+      }
+    ]
+  }
+}
