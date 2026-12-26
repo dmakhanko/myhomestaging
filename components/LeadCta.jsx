@@ -11,7 +11,7 @@ import { Button } from "@/components/ui/button";
 const KEY = "leadTopic";
 export const LEAD_CTA_TEXT = "Расскажите о вашей квартире — обсудим задачу и примерный бюджет.";
 
-// «ЖК «Березки», Москва (ЮАО) — квартира под сдачу» → «ЖК «Березки», Москва (ЮАО)»
+// «ЖК «Саларьево парк», Москва — квартира под сдачу» → «ЖК «Саларьево парк», Москва»
 export function shortCaseTitle(title = "") {
   return title.split(" — ")[0].split(": ")[0].trim();
 }
