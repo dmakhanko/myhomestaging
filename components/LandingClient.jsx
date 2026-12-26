@@ -394,11 +394,13 @@ export default function LandingClient({ content }) {
               .
             </p>
             <div className="mt-6 grid gap-6 lg:grid-cols-2">
-              {(portfolio.cards || []).map((c, idx) => {
+              {(portfolio.cards || []).map((c, idx, cards) => {
                 const portfolioColors = ["#D8CCE3", "#A8C7A1", "#E8A05B", "#9FB5B5"];
                 const color = portfolioColors[idx % portfolioColors.length];
+                // В два столбца нижний ряд при чётном числе карточек — две последние: линия-разделитель не нужна ни под одной
+                const lgLastRow = cards.length % 2 === 0 && idx === cards.length - 2;
                 return (
-                  <div key={c.id} className="pb-6 border-b border-[#E6E1D7] last:border-b-0 last:pb-0">
+                  <div key={c.id} className={`pb-6 border-b border-[#E6E1D7] last:border-b-0 last:pb-0${lgLastRow ? " lg:border-b-0 lg:pb-0" : ""}`}>
                     <div className="flex flex-wrap items-start justify-between gap-3">
                       <div>
                         <div className="text-base font-medium text-[#333333]">{c.title}</div>
